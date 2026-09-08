@@ -1,6 +1,6 @@
 ## Olá, sou o Italo
 
 
-- 📕Estudande de Engenharia de Software
+- Estudande de Engenharia de Software
   
 
